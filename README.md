@@ -33,7 +33,7 @@
 | 5 | 📹 油管视频（含 YouTube 翻译 API） | 香港节点 |
 | 6 | 🔒 哔哩哔哩 | DIRECT |
 | 7 | 🏠 私有网络 / 局域网 | DIRECT |
-| 8 | 📲 电报消息 | 节点选择 |
+| 8 | 📲 电报消息 | 香港节点 |
 | 9 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 节点选择 |
 | 10 | Ⓜ️ 微软服务 | 节点选择 |
 | 11 | 🐦 推特服务（X / Twitter，含 grok.com） | 日本节点 |
@@ -57,6 +57,7 @@
 | 🔍 谷歌服务 | 🇯🇵 日本节点 | 🇭🇰 香港节点、节点选择、PROXY、DIRECT |
 | 🤖 AI 服务 | 🇺🇸 美国节点 | 节点选择、PROXY、DIRECT |
 | 📹 油管视频 | 🇭🇰 香港节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
+| 📲 电报消息 | 🇭🇰 香港节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
 | 🐦 推特服务 | 🇯🇵 日本节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
 | 🍎 苹果推送 | 🚀 节点选择 | PROXY、DIRECT |
 | 🍏 苹果服务 | DIRECT | 节点选择、PROXY |
