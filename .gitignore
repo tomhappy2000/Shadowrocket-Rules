@@ -1,2 +1,6 @@
 .DS_Store
 DB/
+
+# IntelliJ IDEA 项目配置
+.idea/
+*.iml
