@@ -30,7 +30,7 @@
 | 2 | 📧 邮件服务（IMAP / POP3 / SMTP） | PROXY，可切换 DIRECT 或地区节点 |
 | 3 | 🔍 谷歌服务（含 Gemini） | 日本节点，可手动切香港节点 |
 | 4 | 🤖 AI 服务（ChatGPT、Claude、苹果智能等） | 美国节点 |
-| 5 | 📹 油管视频（含 YouTube 翻译 API） | 节点选择 |
+| 5 | 📹 油管视频（含 YouTube 翻译 API） | 香港节点 |
 | 6 | 🔒 哔哩哔哩 | DIRECT |
 | 7 | 🏠 私有网络 / 局域网 | DIRECT |
 | 8 | 📲 电报消息 | 节点选择 |
@@ -56,6 +56,7 @@
 | 📧 邮件服务 | PROXY | DIRECT、节点选择、日本节点、香港节点 |
 | 🔍 谷歌服务 | 🇯🇵 日本节点 | 🇭🇰 香港节点、节点选择、PROXY、DIRECT |
 | 🤖 AI 服务 | 🇺🇸 美国节点 | 节点选择、PROXY、DIRECT |
+| 📹 油管视频 | 🇭🇰 香港节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
 | 🐦 推特服务 | 🇯🇵 日本节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
 | 🍎 苹果推送 | 🚀 节点选择 | PROXY、DIRECT |
 | 🍏 苹果服务 | DIRECT | 节点选择、PROXY |
