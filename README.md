@@ -36,7 +36,7 @@
 | 8 | 📲 电报消息 | 节点选择 |
 | 9 | 🐱 代码托管（GitHub、GitLab、Atlassian） | 节点选择 |
 | 10 | Ⓜ️ 微软服务 | 节点选择 |
-| 11 | 🐦 推特服务（X / Twitter，含 grok.com） | 节点选择 |
+| 11 | 🐦 推特服务（X / Twitter，含 grok.com） | 日本节点 |
 | 12 | 🏦 汇丰香港（含 Reward+） | DIRECT |
 | 13 | 🏦 其他香港银行 | DIRECT |
 | 14 | 📈 券商服务（富途 / moomoo / 长桥 / 老虎 / 雪盈 / 盈透） | 香港节点 |
@@ -56,7 +56,7 @@
 | 📧 邮件服务 | PROXY | DIRECT、节点选择、日本节点、香港节点 |
 | 🔍 谷歌服务 | 🇯🇵 日本节点 | 🇭🇰 香港节点、节点选择、PROXY、DIRECT |
 | 🤖 AI 服务 | 🇺🇸 美国节点 | 节点选择、PROXY、DIRECT |
-| 🐦 推特服务 | 🚀 节点选择 | PROXY、DIRECT、REJECT |
+| 🐦 推特服务 | 🇯🇵 日本节点 | 🚀 节点选择、PROXY、DIRECT、REJECT |
 | 🍎 苹果推送 | 🚀 节点选择 | PROXY、DIRECT |
 | 🍏 苹果服务 | DIRECT | 节点选择、PROXY |
 | 🏦 汇丰香港 | DIRECT | 🇭🇰 香港节点、节点选择、PROXY |
